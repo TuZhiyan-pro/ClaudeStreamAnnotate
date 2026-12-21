@@ -1,0 +1,19 @@
+# 要排除的东西（本地开发产物 / 私人信息）—— 别进 git
+
+# 本地配置（里面有本机的绝对路径：background=C:\Users\...\xxx.png）
+annotator-config.ini
+annotator-config.ini.bak
+
+# 自检输出 / 调试日志
+_selftest.txt
+
+# 各轮改之前的备份
+backup-*/
+
+# 编辑器的零碎
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
